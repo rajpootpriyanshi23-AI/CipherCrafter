@@ -1,5 +1,4 @@
 # CipherCrafter
-My Cognifyz internship project's level1 task3
 
 A Java console application that generates strong, customizable random passwords based on user-selected criteria.
 
